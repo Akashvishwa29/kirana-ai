@@ -1,0 +1,9 @@
+{
+  "adjusted_daily_sales_base": 6000,
+  "days_remaining": 2,
+  "forecast_horizon": 5,
+  "predicted_demand_base": 30000,
+  "raw_reorder_base": 18000,
+  "recommended_order_base": 20000,
+  "stock_status": "CRITICAL"
+}

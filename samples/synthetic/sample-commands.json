@@ -1,0 +1,25 @@
+{
+  "label": "Synthetic Test Commands (Labeled Test Fixtures)",
+  "commands": [
+    {
+      "text": "आज पांच किलो आटा, दस किलो चावल और तीन किलो अरहर दाल आई है।",
+      "selected_mode": "AUTO",
+      "expected_intent": "PURCHASE"
+    },
+    {
+      "text": "डेढ़ किलो बेसन बेच दिया।",
+      "selected_mode": "AUTO",
+      "expected_intent": "SALE"
+    },
+    {
+      "text": "दो दर्जन साबुन आए हैं।",
+      "selected_mode": "AUTO",
+      "expected_intent": "PURCHASE"
+    },
+    {
+      "text": "मेरे पास कितना आटा बचा है?",
+      "selected_mode": "AUTO",
+      "expected_intent": "STOCK_QUERY"
+    }
+  ]
+}

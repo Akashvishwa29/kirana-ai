@@ -1,0 +1,24 @@
+{
+  "name": "kirana-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kirana AI — Voice-First Inventory Intelligence for small Indian kirana shopkeepers",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "setup": "npm install && npm run migrate && npm run seed",
+    "dev": "concurrently -k -n backend,frontend -c green,blue \"npm --workspace=backend run dev\" \"npm --workspace=frontend run dev\"",
+    "build": "npm --workspace=backend run build && npm --workspace=frontend run build",
+    "start": "npm --workspace=backend run start",
+    "test": "npm --workspace=backend run test && npm --workspace=frontend run typecheck",
+    "migrate": "npm --workspace=backend run migrate",
+    "seed": "npm --workspace=backend run seed",
+    "backup": "npm --workspace=backend run backup",
+    "verify-env": "npm --workspace=backend run verify-env"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

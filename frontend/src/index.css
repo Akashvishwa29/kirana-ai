@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #F5F7F2;
+  --surface-white: #FFFFFF;
+  --primary-green: #15803D;
+  --dark-green: #14532D;
+  --text-primary: #17221B;
+  --text-secondary: #64748B;
+  --warning-amber: #D97706;
+  --critical-red: #DC2626;
+}
+
+body {
+  font-family: 'Inter', 'Noto Sans', 'Noto Sans Devanagari', 'Noto Sans Gujarati', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #15803D;
+  outline-offset: 2px;
+}
+
+/* Native modal dialog scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(23, 34, 27, 0.45);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

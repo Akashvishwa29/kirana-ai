@@ -1,0 +1,13 @@
+{
+  "fixture": "Section 24 Mandatory Automated Forecast Test",
+  "input": {
+    "current_stock_base": 12000,
+    "average_daily_sales_base": 4000,
+    "supplier_lead_days": 3,
+    "safety_days": 2,
+    "season_multiplier": 1.5,
+    "reorder_pack_size_base": 5000,
+    "has_complete_14d": true,
+    "has_complete_30d_zero_sales": false
+  }
+}

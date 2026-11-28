@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+**/.env
+.env.local
+.env.*.local
+!.env.example
+!**/.env.example
+
+# Dependencies & Build
+node_modules/
+dist/
+build/
+.vite/
+
+# Private Databases & Backups
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/backups/
+*.db
+*.db-wal
+*.db-shm
+
+# Temporary Uploads & Private Media
+uploads/
+tmp/
+temp/
+*.webm
+*.ogg
+*.wav
+*.mp3
+*.m4a
+samples/real/
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
